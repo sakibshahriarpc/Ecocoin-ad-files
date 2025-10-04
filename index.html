@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoCoin Bangladesh</title>
+  <style>
+    /* Reset + Base */
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: "Segoe UI", Arial, sans-serif; background:#f9fdf9; color:#333; scroll-behavior:smooth; }
+    a { text-decoration:none; }
+    img { max-width:100%; border-radius:10px; }
+
+    /* Header */
+    header { background:linear-gradient(135deg, #2e7d32, #1b5e20); color:white; padding:60px 20px; text-align:center; }
+    header h1 { font-size:2.5rem; margin-bottom:10px; }
+    header p { font-size:1.1rem; opacity:0.9; }
+
+    /* Navbar */
+    nav { position:sticky; top:0; z-index:1000; background:#1b5e20; display:flex; justify-content:center; flex-wrap:wrap; }
+    nav a { color:white; padding:15px 25px; display:block; transition:0.3s; font-weight:500; }
+    nav a:hover { background:#4caf50; border-radius:4px; }
+
+    /* Section */
+    section { padding:80px 20px; max-width:1100px; margin:auto; }
+    section h2 { text-align:center; font-size:2rem; color:#2e7d32; margin-bottom:40px; position:relative; }
+    section h2::after { content:""; width:60px; height:4px; background:#4caf50; display:block; margin:10px auto; border-radius:2px; }
+
+    /* Card */
+    .card { background:white; padding:30px; margin:20px 0; border-radius:12px; box-shadow:0 6px 20px rgba(0,0,0,0.08); transition:0.3s; }
+    .card:hover { transform:translateY(-5px); box-shadow:0 10px 25px rgba(0,0,0,0.12); }
+    .btn-link { color:#2e7d32; font-weight:bold; border:2px solid #2e7d32; padding:8px 16px; border-radius:6px; transition:0.3s; }
+    .btn-link:hover { background:#2e7d32; color:white; }
+
+    /* How it Works */
+    ol { margin-left:20px; line-height:1.8; }
+
+    /* Grid Layout */
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:20px; }
+
+    /* Footer */
+    footer { background:#333; color:white; text-align:center; padding:25px; margin-top:50px; font-size:0.9rem; }
+
+    /* Animation */
+    [data-animate] { opacity:0; transform:translateY(30px); transition:all 0.8s ease; }
+    [data-animate].active { opacity:1; transform:translateY(0); }
+
+    @media(max-width:768px){
+      header h1 { font-size:2rem; }
+      nav a { padding:12px 15px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>🌍 EcoCoin – Bangladesh’s Recycling Rewards App</h1>
+    <p>Turn waste into value. Recycle, earn rewards, and build a greener Bangladesh.</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#how">How It Works</a>
+    <a href="#tvc">TVC</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" data-animate>
+    <h2>Welcome to EcoCoin</h2>
+    <div class="card">
+      <p>
+        EcoCoin is a mobile app that motivates citizens to recycle plastic bottles and other waste. 
+        Earn EcoCoins for every deposit and redeem them at partner shops for discounts, mobile recharge, 
+        and more. Together, let’s reduce plastic pollution and build a sustainable future for Bangladesh.
+      </p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" data-animate>
+    <h2>About EcoCoin</h2>
+    <div class="card">
+      <h3>🌍 Problem Statement</h3>
+      <p>Bangladesh faces a severe plastic waste crisis. In Dhaka, bottles and packaging clog drains, rivers, and streets, causing pollution, flooding, and serious health hazards.</p>
+      <h3>💡 Our Solution</h3>
+      <p>EcoCoin rewards citizens for recycling. Deposit bottles at EcoCoin points → earn coins instantly → redeem them for benefits. The collected waste is sold to recycling companies, supporting both the environment and local businesses.</p>
+      <h3>🎯 Target Market</h3>
+      <p>Urban youth, students, professionals, and eco-conscious families. EcoCoin combines social impact with real rewards — citizens gain benefits, shops get more customers, and recycling companies secure a steady material supply.</p>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how" data-animate>
+    <h2>How It Works</h2>
+    <div class="card grid">
+      <div>
+        <ol>
+          <li>Collect your plastic bottles and recyclables.</li>
+          <li>Drop them at EcoCoin collection points.</li>
+          <li>Earn EcoCoins instantly for each deposit.</li>
+          <li>Redeem EcoCoins for mobile recharge, discounts, or partner shop rewards.</li>
+        </ol>
+      </div>
+      <div>
+        <img src="https://cdn.pixabay.com/photo/2017/01/31/20/27/recycling-2023292_960_720.png" alt="How it works">
+      </div>
+    </div>
+  </section>
+
+  <!-- TVC Section -->
+  <section id="tvc" data-animate>
+    <h2>Our TVC</h2>
+    <div class="card" style="text-align:center;">
+      <p>
+        Watch our campaign video 👉 
+        <a href="https://youtu.be/cttcAxTyguE?si=IBqBIabFIwYd_Aoa" target="_blank" class="btn-link">Click to Watch</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" data-animate>
+    <h2>Contact Us</h2>
+    <div class="card grid">
+      <div>
+        <p>📧 Email: <a href="mailto:ecocoin.bd@gmail.com">ecocoin.bd@gmail.com</a></p>
+        <p>📞 Phone: +880 321098894</p>
+        <p>📍 Dhaka, Bangladesh</p>
+      </div>
+      <div>
+        <img src="https://cdn.pixabay.com/photo/2016/11/29/12/54/phone-1869510_960_720.png" alt="Contact EcoCoin">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 EcoCoin Bangladesh | All Rights Reserved</p>
+  </footer>
+
+  <!-- Animation Script -->
+  <script>
+    const elements = document.querySelectorAll("[data-animate]");
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){ entry.target.classList.add("active"); }
+      });
+    }, { threshold:0.2 });
+
+    elements.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
